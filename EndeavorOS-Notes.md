@@ -1,3 +1,5 @@
+Endeavor has become one of my favorite Linux distributions (or at least is the closest I can get to Arch Linux without loosing my mind).
+
 # Major Packages:
 - Gnome &nbsp;&nbsp;&nbsp; Base desktop environment used to set up the rice.
 - Sway  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; Wayland compositor and tiling window manager.
