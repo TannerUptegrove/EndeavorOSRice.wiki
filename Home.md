@@ -1,6 +1,7 @@
 Endeavor has become one of my favorite Linux distributions.<br>
 (Or at least is the closest I can get to Arch Linux without loosing my mind).
 <br>
+<br>
 
 ## Major Packages:
 - Gnome &nbsp;&nbsp;&nbsp; Base desktop environment used to set up the rice.
