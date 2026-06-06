@@ -1,4 +1,4 @@
-Endeavor has become one of my favorite Linux distributions (or at least is the closest I can get to Arch Linux without loosing my mind).
+Endeavor has become one of my favorite Linux distributions <br>(or at least is the closest I can get to Arch Linux without loosing my mind).
 <br>
 <br>
 
