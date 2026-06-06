@@ -3,7 +3,7 @@ Endeavor has become one of my favorite Linux distributions.<br>
 <br>
 <br>
 
-# Major Packages:
+## Major Packages:
 - Gnome &nbsp;&nbsp;&nbsp; Base desktop environment used to set up the rice.
 - Sway  &nbsp;&nbsp; &nbsp;&nbsp;&nbsp; Wayland compositor and tiling window manager.
 - Waybar &nbsp;&nbsp;&nbsp;Taskbar
