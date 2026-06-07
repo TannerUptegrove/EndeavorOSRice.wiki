@@ -25,3 +25,9 @@ Terminal emulator.
 Application Launcher.
 * Customized with the config.rasi and theme.rasi files in .config/rofi/.
 * Generally recommended to not use images here as they will load slower than the rest of the launcher.
+<br>
+
+## [Monaspace Krypton](https://github.com/githubnext/monaspace) (Static)
+My preferred font to use for Kitty, Waybar, and Rofi.
+* Must be moved into the /usr/share/fonts/ folder for it to work across the system.
+* Once inserted the font cache must be reloaded using ```fc-cache -f -v```.
