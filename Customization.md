@@ -19,7 +19,6 @@ Terminal emulator.
 * GNOME by default sounds a bell alert when the backspace is pressed while there is no text to delete. This can disabled in the kitty.conf file.
 * The kitty.conf file can also be used to assign terminal text colors.
 <br>
-<br>
 
 ## Rofi
 Application Launcher.
